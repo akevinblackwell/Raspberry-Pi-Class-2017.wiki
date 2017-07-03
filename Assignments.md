@@ -5,6 +5,7 @@ In mathematics, a factorial is defined as any positive integer number times all 
 Examples:
 
 3! = 3 x 2 x 1 = 6
+
 5! = 5 x 4 x 3 x 2 x 1 = 120
 
 Write a function in Python that calculates the factorial of any integer number.  Your program should:
