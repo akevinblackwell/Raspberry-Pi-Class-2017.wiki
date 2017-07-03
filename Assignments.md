@@ -1,6 +1,6 @@
 Assignment #2: A Factorial Function
 
-In mathematics, a factorial is defined as any positive integer number times all of the integers below it ending at one.
+In mathematics, a factorial is defined as any positive integer times all of the integers below it ending at one.
 
 Examples:
 
