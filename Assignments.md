@@ -19,8 +19,8 @@ example.  "The factorial of 3 is 6."
 Hint #1: A function that will add 3 to a number looks like this:
 
 def add(x):   # add function  
-    x = x + 3  
-    return x  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    x = x + 3  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    return x  
 
 y = int(raw_input())  # main program that calls add function  
 y = add(y)  
