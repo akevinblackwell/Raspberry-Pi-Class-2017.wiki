@@ -19,16 +19,12 @@ example.  "The factorial of 3 is 6."
 ================================================================
 Hint #1: A function that will add 3 to a number looks like this:
 
-===========================
 def add(x):   # add function
     x = x + 3
     return x
-
 
 y = int(raw_input())  # main program that calls add function
 y = add(y)
 print(y)
 
-
 How can you change this simple function to calculate a factorial?
-============================
