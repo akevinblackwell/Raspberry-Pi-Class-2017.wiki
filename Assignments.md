@@ -1,3 +1,9 @@
+Assignment #3:  Get SSH working
+
+https://www.thoughtco.com/setup-use-ssh-with-raspberry-pi-958618
+
+
+
 Assignment #2: A Factorial Function
 
 In mathematics, a factorial is defined as any positive integer times all of the integers below it ending at one.
