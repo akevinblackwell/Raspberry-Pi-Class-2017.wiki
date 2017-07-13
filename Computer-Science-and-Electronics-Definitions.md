@@ -24,7 +24,7 @@
 
 **Alternating Current (AC)** - means that the amperage thru a circuit switches between positive and negative in a sine wave.  The voltage from a house plus is 110V but that voltage isn't current.  It alternates at 60Hz from positive to negative.
 
-**AC/DC** - An awesome rock band that sings "Highway to Hell!" and "Dirty Deeds Done Dirt Cheap".
+**AC/DC** - a circuit that can work in AC mode or DC mode.  (Pretty rare.)  Also, an awesome rock band that sings "Highway to Hell!" and "Dirty Deeds Done Dirt Cheap".
 
 
 
